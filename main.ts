@@ -1,3 +1,12 @@
+// HomeLedger — the Alvarez family's household budget site, built for make.fun's
+// "Make the best household budget site" bounty. Maya and Daniel, with Sofia (9)
+// and Leo (6), track November 2026 in one place: a dashboard, transactions,
+// budgets, savings goals, reports, and bills, all with real figures and
+// controls that actually work. The site is plain static files and runs
+// offline in a browser, on desktop and on a phone, with no network requests.
+// This program hands the entry in: it copies app/ and screenshots/ from
+// beside this file to /output and writes /output/dossier.json with
+// buildDossier, the summary the judge reads.
 // A working best-site-01 entry (Node 22, standard library only): the site is this directory's app/ folder, plain
 // static files a browser opens at app/index.html (ES modules, CSS, no build step), its content held in its own files:
 // nothing it runs, styles or shows loads over the network. The program hands it in: it copies app/ and screenshots/
